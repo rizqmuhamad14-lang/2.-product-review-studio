@@ -4,6 +4,11 @@
   "private": true,
   "description": "Backend aman untuk mengambil metadata produk publik dari URL marketplace",
   "type": "module",
-  "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
-  "engines": { "node": ">=20" }
+  "scripts": {
+    "start": "node server.ts",
+    "dev": "node --watch server.ts"
+  },
+  "engines": {
+    "node": "22.x"
+  }
 }
